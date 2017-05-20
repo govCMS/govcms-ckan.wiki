@@ -4,7 +4,7 @@ To be added here soon! (May 2017)
 
 ## Demonstration Video
 
-Watch @jeremy-doghouse give a quick run through of how to use the module at DrupalSouth Gold Coast 2016
+Watch Jeremy give a quick run through of how to use the module at DrupalSouth Gold Coast 2016
 
 https://youtu.be/_mJ8PRbVK0A?t=27m22s
 
