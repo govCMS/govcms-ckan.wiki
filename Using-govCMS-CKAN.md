@@ -4,7 +4,9 @@ To be added here soon! (May 2017)
 
 ## Draft User Guide
 
-There is one in progress at the govCMS community site https://community.govcms.gov.au/t/getting-started-with-govcms-ckan/580 (Login Required)
+There is one in progress at the govCMS community site  (Login Required)
+
+https://community.govcms.gov.au/t/getting-started-with-govcms-ckan/580
 
 ## Demonstration Video
 
