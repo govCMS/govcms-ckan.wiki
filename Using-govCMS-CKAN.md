@@ -2,6 +2,10 @@
 
 To be added here soon! (May 2017)
 
+## Draft User Guide
+
+There is one in progress at the govCMS community site https://community.govcms.gov.au/t/getting-started-with-govcms-ckan/580 (Login Required)
+
 ## Demonstration Video
 
 Watch Jeremy give a quick run through of how to use the module at DrupalSouth Gold Coast 2016
